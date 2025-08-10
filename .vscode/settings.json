@@ -1,0 +1,10 @@
+{
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "rust-analyzer.server.extraEnv": {
+        "DATABASE_URL": "postgres://lbl:lbl@localhost/lbl"
+    },
+    "yaml.schemas": {
+        "https://raw.githubusercontent.com/lttle-cloud/ignition/refs/heads/master/schemas/resources.json": ".lttle/*.yaml"
+    }
+}

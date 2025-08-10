@@ -1,0 +1,19 @@
+[package]
+name = "lttle-by-lttle-api"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "lttle-by-lttle-api"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.98"
+axum = "0.8.4"
+serde = { version = "1.0.219", features = ["derive"] }
+tokio = { version = "1.47.1", features = ["full"] }
+dotenvy = "0.15"
+sqlx = { version = "0.8.6", features = ["postgres", "runtime-tokio", "macros", "tls-rustls", "migrate", "time", "chrono"] }
+chrono = "0.4.41"
+chrono-tz = "0.10.4"
+tower = "0.5.2"
